@@ -5,7 +5,7 @@ import (
 	"errors"
 	"sync"
 
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-live-interaction-hub/pkg/logger"
 	"go.uber.org/zap"
 )
 

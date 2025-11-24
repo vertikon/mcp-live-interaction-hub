@@ -7,9 +7,9 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/vertikon/mcp-hulk/cmd/mcp-init/internal/config"
-	"github.com/vertikon/mcp-hulk/cmd/mcp-init/internal/handlers"
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-live-interaction-hub/cmd/mcp-init/internal/config"
+	"github.com/vertikon/mcp-live-interaction-hub/cmd/mcp-init/internal/handlers"
+	"github.com/vertikon/mcp-live-interaction-hub/pkg/logger"
 	"go.uber.org/zap"
 )
 

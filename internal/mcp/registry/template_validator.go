@@ -7,8 +7,8 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/vertikon/mcp-hulk/internal/mcp/validators"
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-live-interaction-hub/internal/mcp/validators"
+	"github.com/vertikon/mcp-live-interaction-hub/pkg/logger"
 	"go.uber.org/zap"
 	"gopkg.in/yaml.v3"
 )
